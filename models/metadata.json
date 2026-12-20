@@ -1,0 +1,319 @@
+{
+  "best_classifier": "Random Forest",
+  "best_regressor": "Random Forest",
+  "numeric_features": [
+    "targeted_productivity",
+    "smv",
+    "wip",
+    "over_time",
+    "incentive",
+    "idle_time",
+    "idle_men",
+    "no_of_style_change",
+    "no_of_workers",
+    "month",
+    "week",
+    "smv_per_worker",
+    "overtime_per_worker",
+    "has_incentive",
+    "had_idle_time"
+  ],
+  "categorical_features": [
+    "department",
+    "day",
+    "team"
+  ],
+  "classification_results": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.822,
+      "precision": 0.857,
+      "recall": 0.909,
+      "f1": 0.882,
+      "f1_missed_target": 0.64,
+      "roc_auc": 0.88
+    },
+    {
+      "model": "Random Forest (tuned)",
+      "accuracy": 0.822,
+      "precision": 0.849,
+      "recall": 0.92,
+      "f1": 0.883,
+      "f1_missed_target": 0.628,
+      "roc_auc": 0.878
+    },
+    {
+      "model": "XGBoost (tuned)",
+      "accuracy": 0.808,
+      "precision": 0.83,
+      "recall": 0.928,
+      "f1": 0.876,
+      "f1_missed_target": 0.577,
+      "roc_auc": 0.85
+    },
+    {
+      "model": "AdaBoost",
+      "accuracy": 0.808,
+      "precision": 0.832,
+      "recall": 0.924,
+      "f1": 0.876,
+      "f1_missed_target": 0.582,
+      "roc_auc": 0.85
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.828,
+      "precision": 0.853,
+      "recall": 0.924,
+      "f1": 0.887,
+      "f1_missed_target": 0.64,
+      "roc_auc": 0.847
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "accuracy": 0.806,
+      "precision": 0.851,
+      "recall": 0.89,
+      "f1": 0.87,
+      "f1_missed_target": 0.615,
+      "roc_auc": 0.834
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.761,
+      "precision": 0.815,
+      "recall": 0.871,
+      "f1": 0.842,
+      "f1_missed_target": 0.511,
+      "roc_auc": 0.794
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.786,
+      "precision": 0.804,
+      "recall": 0.935,
+      "f1": 0.865,
+      "f1_missed_target": 0.49,
+      "roc_auc": 0.763
+    }
+  ],
+  "regression_results": [
+    {
+      "model": "Random Forest",
+      "MAE": 0.0734,
+      "RMSE": 0.1197,
+      "R2": 0.4899
+    },
+    {
+      "model": "XGBoost",
+      "MAE": 0.0749,
+      "RMSE": 0.119,
+      "R2": 0.4955
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "MAE": 0.0863,
+      "RMSE": 0.1277,
+      "R2": 0.4194
+    },
+    {
+      "model": "Decision Tree",
+      "MAE": 0.091,
+      "RMSE": 0.1398,
+      "R2": 0.3042
+    },
+    {
+      "model": "Baseline (actual = target)",
+      "MAE": 0.0975,
+      "RMSE": 0.1487,
+      "R2": 0.2126
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 0.1051,
+      "RMSE": 0.1376,
+      "R2": 0.3262
+    }
+  ],
+  "cv_auc": [
+    {
+      "model": "Logistic Regression",
+      "mean ROC-AUC": 0.806,
+      "std": 0.023
+    },
+    {
+      "model": "Decision Tree",
+      "mean ROC-AUC": 0.802,
+      "std": 0.039
+    },
+    {
+      "model": "Random Forest",
+      "mean ROC-AUC": 0.877,
+      "std": 0.014
+    },
+    {
+      "model": "AdaBoost",
+      "mean ROC-AUC": 0.843,
+      "std": 0.022
+    },
+    {
+      "model": "XGBoost",
+      "mean ROC-AUC": 0.859,
+      "std": 0.015
+    },
+    {
+      "model": "Neural Network (MLP)",
+      "mean ROC-AUC": 0.833,
+      "std": 0.032
+    }
+  ],
+  "feature_set_experiment": [
+    {
+      "feature set": "All features",
+      "model": "Random Forest",
+      "CV ROC-AUC": 0.877,
+      "CV F1": 0.884
+    },
+    {
+      "feature set": "All features",
+      "model": "XGBoost",
+      "CV ROC-AUC": 0.859,
+      "CV F1": 0.882
+    },
+    {
+      "feature set": "Without incentive",
+      "model": "Random Forest",
+      "CV ROC-AUC": 0.863,
+      "CV F1": 0.879
+    },
+    {
+      "feature set": "Without incentive",
+      "model": "XGBoost",
+      "CV ROC-AUC": 0.844,
+      "CV F1": 0.879
+    },
+    {
+      "feature set": "Planning features only",
+      "model": "Random Forest",
+      "CV ROC-AUC": 0.834,
+      "CV F1": 0.881
+    },
+    {
+      "feature set": "Planning features only",
+      "model": "XGBoost",
+      "CV ROC-AUC": 0.821,
+      "CV F1": 0.876
+    }
+  ],
+  "mlp_experiment": [
+    {
+      "hidden layers": "(32, 16)",
+      "alpha": 0.0,
+      "early stopping": true,
+      "CV ROC-AUC": 0.693,
+      "std": 0.061
+    },
+    {
+      "hidden layers": "(32, 16)",
+      "alpha": 0.01,
+      "early stopping": false,
+      "CV ROC-AUC": 0.802,
+      "std": 0.032
+    },
+    {
+      "hidden layers": "(16,)",
+      "alpha": 0.01,
+      "early stopping": false,
+      "CV ROC-AUC": 0.791,
+      "std": 0.043
+    },
+    {
+      "hidden layers": "(64, 32)",
+      "alpha": 0.1,
+      "early stopping": false,
+      "CV ROC-AUC": 0.814,
+      "std": 0.034
+    },
+    {
+      "hidden layers": "(32,)",
+      "alpha": 1.0,
+      "early stopping": false,
+      "CV ROC-AUC": 0.833,
+      "std": 0.032
+    }
+  ],
+  "cluster_profile": [
+    {
+      "cluster": 0,
+      "records": 147,
+      "sewing_share": 1.0,
+      "smv": 25.41,
+      "workers": 54.9,
+      "over_time": 5206.53,
+      "incentive": 25.27,
+      "style_changes": 1.22,
+      "idle_time": 0.3,
+      "actual": 0.63,
+      "met_target_rate": 0.72
+    },
+    {
+      "cluster": 1,
+      "records": 506,
+      "sewing_share": 0.0,
+      "smv": 3.89,
+      "workers": 10.25,
+      "over_time": 1917.15,
+      "incentive": 29.64,
+      "style_changes": 0.0,
+      "idle_time": 0.0,
+      "actual": 0.75,
+      "met_target_rate": 0.6
+    },
+    {
+      "cluster": 2,
+      "records": 540,
+      "sewing_share": 1.0,
+      "smv": 22.63,
+      "workers": 51.74,
+      "over_time": 6863.2,
+      "incentive": 50.0,
+      "style_changes": 0.0,
+      "idle_time": 0.04,
+      "actual": 0.75,
+      "met_target_rate": 0.86
+    },
+    {
+      "cluster": 3,
+      "records": 4,
+      "sewing_share": 1.0,
+      "smv": 27.18,
+      "workers": 57.25,
+      "over_time": 6420.0,
+      "incentive": 5.75,
+      "style_changes": 0.0,
+      "idle_time": 202.5,
+      "actual": 0.51,
+      "met_target_rate": 0.5
+    }
+  ],
+  "permutation_importance": {
+    "incentive": 0.0577,
+    "has_incentive": 0.054,
+    "wip": 0.0261,
+    "smv": 0.0207,
+    "no_of_workers": 0.0185,
+    "smv_per_worker": 0.0142,
+    "over_time": 0.0125,
+    "department": 0.0122,
+    "targeted_productivity": 0.0113,
+    "day": 0.0101,
+    "team": 0.0092,
+    "week": 0.009,
+    "month": 0.0086,
+    "overtime_per_worker": 0.0073,
+    "idle_men": 0.0023,
+    "had_idle_time": 0.0022,
+    "idle_time": 0.0019,
+    "no_of_style_change": -0.0
+  }
+}

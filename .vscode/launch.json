@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EchoPoint AI – desktop app",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app/echopoint_app.py",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ]
+}
